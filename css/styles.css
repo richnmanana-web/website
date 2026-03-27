@@ -1,0 +1,235 @@
+
+ *{
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+
+ 
+
+.hero {
+  background: url("../images/appleComputer.jpg");
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 5%;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: black;
+}
+
+.hero-text {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+}
+
+.hero-text h1 {
+  font-size: 3rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+.about{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding-bottom: 40px;
+    padding-top: 40px;
+    
+}
+.about-inner{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 70px;
+    padding-bottom: 70px;
+    width: 90%;
+    gap: 30px;
+}
+
+.about-inner{
+  color: #848181;
+}
+
+.services{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 25px;
+    gap:20px;
+    background: #F2F2F2;
+}
+
+.btn{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+   width:140px;
+    height: 60px;
+    background-color: #FAAA60;
+    color: white;
+    border: none;
+    font-weight: bolder;
+}
+.services h2{
+
+    font-size: 30px;
+    line-height: 1.2;
+    font-weight:bolder;
+    padding-top: 35px;
+    padding-bottom: 35px;
+    color:#6E6E6E;
+}
+.services-inner p{
+    text-align: center;
+    font-size: 16px;
+    color: #6E6E6E;
+    font-weight: 100px;
+    padding-bottom: 35px;
+    width: 65%;
+    margin: 0 auto;
+}
+.testimonials {
+  padding: 60px 10%;
+  text-align: center;
+  background-color: #fff;
+}
+
+.testimonials h2 {
+  font-size: 1.8rem;
+  margin-bottom: 40px;
+  color: #333;
+}
+
+.testimonials-container {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+}
+
+.testimonial-card {
+  flex: 1;
+  background-color: #fafafa;
+  padding: 30px;
+  text-align: center;
+}
+
+.testimonial-card p {
+  color: #999;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.testimonial-card span {
+  color: #666;
+  font-weight: bold;
+  
+}
+
+.newsletter {
+  background-color: #fca311;
+  padding: 60px 10%;
+  text-align: center;
+  color: white;
+}
+
+.newsletter h2 {
+  font-size: 2rem;
+  margin-bottom: 30px;
+  text-transform: uppercase;
+}
+
+.newsletter-form {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  align-items: center;
+}
+
+.newsletter-form input[type="text"],.newsletter-form input[type="email"]{
+    width: 160px;
+    height: 25px;
+    padding: 7px;
+    border: none;
+    spacing: 0;
+}
+.newsletter-form input[type="email"]{
+    border-top-right-radius: 35px;
+    border-bottom-right-radius: 35px;
+}
+.newsletter-form input[type="text"]{
+    border-top-left-radius: 35px;
+    border-bottom-left-radius: 35px;
+}
+
+.newsletter-form button {
+  padding: 12px 40px;
+  border-radius: 25px;
+  border: none;
+  background-color: #333;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.site-footer {
+  background-color: #333;
+  padding: 60px 10% 40px;
+  text-align: center;
+  color: #999;
+}
+
+.footer-logo img {
+  width: 50px;
+  height: auto;
+  margin-bottom: 30px;
+  filter: grayscale(100%) brightness(1.5);
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-bottom: 30px;
+}
+
+.footer-links a {
+  text-decoration: none;
+  color: #ccc;
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+
+.copyright {
+  font-size: 0.8rem;
+  margin-top: 20px;
+}
+
